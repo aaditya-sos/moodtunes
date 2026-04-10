@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoodTunes - Your AI DJ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+  <header>
+    <h1>MoodTunes 🎧</h1>
+    <p class="subtitle">Your AI DJ for every mood</p>
+  </header>
+
+  <section class="glass-card main-console">
+    <div class="selection-row">
+      <div class="input-group">
+        <label>How are you feeling?</label>
+        <select id="moodSelect">
+          <option value="" disabled selected>— Select Mood —</option>
+          <option value="happy">Happy 😊</option>
+          <option value="sad">Sad 😔</option>
+          <option value="chill">Chill 😌</option>
+          <option value="focus">Focus 📚</option>
+          <option value="energetic">Energetic ⚡</option>
+        </select>
+      </div>
+      <div class="input-group">
+        <label>Preferred Language</label>
+        <select id="langSelect">
+          <option value="" disabled selected>— Select Language —</option>
+          <option value="english">English</option>
+          <option value="tamil">Tamil</option>
+          <option value="hindi">Hindi</option>
+          <option value="telugu">Telugu</option>
+          <option value="malayalam">Malayalam</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="button-group">
+      <button id="generateBtn" class="glow-button">Play My Vibe 🎶</button>
+      <button id="surpriseBtn" class="surprise-button">Surprise Me 🎲</button>
+    </div>
+
+    <div id="recommendationArea" class="hidden">
+      <h3 id="djIntro" class="dj-intro"></h3>
+      <div id="songList" class="song-grid"></div>
+    </div>
+  </section>
+
+  <section class="glass-card library-section">
+    <div class="playlist-manager-header">
+      <h2>📁 My Library</h2>
+      <div class="create-box">
+        <input type="text" id="newPlaylistName" placeholder="Playlist name...">
+        <button id="createPlaylistBtn" class="mini-glow-btn">Create</button>
+      </div>
+    </div>
+
+    <div class="view-selector">
+      <select id="playlistViewSelect" class="modern-select"></select>
+    </div>
+
+    <div id="playlistDisplay" class="playlist-grid"></div>
+
+    <div class="library-footer">
+       <button id="deletePlaylistBtn" class="danger-link">🗑️ Delete Current Playlist</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>Handcrafted for your soul ✨</p>
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

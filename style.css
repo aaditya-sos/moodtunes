@@ -1,0 +1,85 @@
+:root {
+  --bg-color: #0b0b15;
+  --glass-bg: rgba(255, 255, 255, 0.05);
+  --glass-border: rgba(255, 255, 255, 0.12);
+  --neon-blue: #00f2fe;
+  --neon-purple: #9d50bb;
+}
+
+body {
+  background: radial-gradient(circle at top, #1a1a2e, #0b0b15);
+  color: #f0f0f0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.app-container { width: 100%; max-width: 600px; }
+
+h1 { 
+  text-align: center; 
+  margin: 0; 
+  font-size: 2.5rem; 
+  background: linear-gradient(to right, var(--neon-blue), var(--neon-purple)); 
+  -webkit-background-clip: text; 
+  -webkit-text-fill-color: transparent; 
+}
+
+.subtitle { text-align: center; color: #888; font-size: 0.9rem; margin-bottom: 30px; }
+
+.glass-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(15px);
+  border: 1px solid var(--glass-border);
+  border-radius: 24px;
+  padding: 25px;
+  margin-bottom: 25px;
+}
+
+.selection-row { display: flex; gap: 15px; margin-bottom: 20px; }
+.input-group { flex: 1; }
+label { display: block; font-size: 0.75rem; color: #aaa; margin-bottom: 8px; }
+
+select, input {
+  width: 100%; padding: 12px; border-radius: 12px; background: rgba(0,0,0,0.3);
+  border: 1px solid #333; color: white; outline: none;
+}
+
+.button-group { display: flex; gap: 10px; }
+.glow-button { 
+  flex: 2; padding: 15px; border-radius: 12px; border: none; 
+  background: linear-gradient(45deg, var(--neon-blue), var(--neon-purple)); 
+  color: white; font-weight: bold; cursor: pointer; 
+}
+
+.surprise-button { 
+  flex: 1; background: #222; color: white; border: 1px solid #444; 
+  border-radius: 12px; cursor: pointer; 
+}
+
+.song-card { 
+  background: rgba(255,255,255,0.03); padding: 15px; border-radius: 15px; 
+  margin-top: 10px; display: flex; justify-content: space-between; align-items: center; 
+  border-left: 4px solid var(--neon-blue); 
+}
+
+.add-btn { background: var(--neon-blue); border: none; padding: 8px 12px; border-radius: 8px; font-weight: bold; cursor: pointer; }
+.remove-btn { color: #ff4d4d; border: 1px solid #ff4d4d; background: none; padding: 5px 10px; border-radius: 8px; cursor: pointer; }
+
+.hidden { display: none; }
+.dj-intro span { font-weight: bold; }
+
+@keyframes surpriseGlow {
+  0% { box-shadow: 0 0 0px var(--neon-purple); transform: scale(0.98); }
+  50% { box-shadow: 0 0 20px var(--neon-purple); transform: scale(1.01); }
+  100% { box-shadow: 0 0 5px var(--neon-purple); transform: scale(1); }
+}
+
+.create-box { display: flex; }
+.mini-glow-btn { background: var(--neon-purple); border: none; padding: 10px 15px; border-radius: 0 10px 10px 0; color: white; cursor: pointer; }
+.create-box input { border-radius: 10px 0 0 10px; }
+.danger-link { color: #ff4d4d; background: none; border: none; font-size: 0.8rem; cursor: pointer; margin-top: 15px; }
+footer { text-align: center; color: #555; font-size: 0.8rem; margin-top: 20px; }
